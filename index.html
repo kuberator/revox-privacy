@@ -1,0 +1,36 @@
+<p>When you turn ReVox on for a tab, it captures that tab's audio, recognises the speech and speaks it again with a synthetic voice. All of this happens inside the extension on your computer, using speech models stored in your browser. The audio, the text it recognises and the new voice are kept in memory only while the extension is running and are not saved or transmitted. If you use the optional "hold video back" feature, video frames from the page are buffered in memory for a few seconds and then discarded.</p>
+
+<h2>Model downloads</h2>
+<p>The first time you use ReVox it downloads open speech models (for example Whisper and Kokoro) from Hugging Face (huggingface.co) and stores them in your browser's storage for this extension. These are data files, not code. Hugging Face receives the ordinary information any web request carries, such as your IP address, under <a href="https://huggingface.co/privacy">Hugging Face's privacy policy</a>. No audio or text is sent with these requests. You can delete the models at any time with "Delete downloaded models" in the ReVox popup, or by removing the extension.</p>
+
+<h2>Settings and usage counter</h2>
+<p>Your settings (accent, voice options), a daily counter of active speech minutes used, and your Whisper Large v3 Turbo free-trial balance are stored locally in Chrome's extension storage. They are not sent to us.</p>
+
+<h2>Premium and payments</h2>
+<p>ReVox shows each installation a random code, such as AE-7KQ2-M9PX. It is stored in Chrome's sync storage so that it follows your Chrome profile. The code is not derived from any personal information.</p>
+<p>If you buy Premium, you pay on Ko-fi (ko-fi.com) and paste that code in your Ko-fi message. Ko-fi and its payment processors handle the payment under Ko-fi's own privacy policy. When Ko-fi notifies us of the payment, our server stores the transaction id, type, amount, currency, the email address Ko-fi provides, and the code from your message, so that we can confirm the payment and help if something goes wrong.</p>
+<p>To check whether Premium has been paid for, the extension sends only the installation code to our server (hosted on Supabase). The server answers yes or no and stores nothing about the request. If you use a signed unlock code instead, it is verified entirely on your computer.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><b>tabCapture</b>, to hear the audio of the tab where you turn ReVox on.</li>
+  <li><b>offscreen</b>, to run speech recognition and voice generation in a hidden extension page.</li>
+  <li><b>activeTab</b> and <b>scripting</b>, to hold back that tab's video for lip sync, only after you click the ReVox button.</li>
+  <li><b>tts</b>, for the optional system-voice engine.</li>
+  <li><b>storage</b>, for your settings, usage counter and Premium status.</li>
+</ul>
+
+<h2>Children</h2>
+<p>ReVox is not directed at children under 13 and does not knowingly collect information from them.</p>
+
+<h2>Deleting your data</h2>
+<p>Removing the extension deletes everything it stores in your browser. To have a payment record deleted, contact us with your Ko-fi transaction details.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top changes too. Significant changes will be noted in the extension's release notes.</p>
+
+<h2>Contact</h2>
+<p>Send a message through <a href="https://ko-fi.com/kuberator">ko-fi.com/kuberator</a>.</p>
+</main>
+</body>
+</html>
